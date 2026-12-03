@@ -32,6 +32,10 @@ An 8-sensor, PID-controlled line follower with a custom 3D-printed chassis and a
 
 Tools: soldering iron and flux, wire cutter and stripper, screwdriver set, breadboard, jumper wires (male-male and male-female), USB cable.
 
+## Circuit diagram
+
+![Circuit Diagram](assets/circuit_diagram.png)
+
 ## Safety
 
 - Charge each LiPo cell separately and never leave it unattended.
